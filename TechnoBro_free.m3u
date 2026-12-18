@@ -36,7 +36,7 @@ http://31.131.141.195:8000/play/1100/index.m3u8
 
 #EXTINF:-1 tvg-id="rentv"tvg-logo="https://epg.iptvx.one/picons/rentv.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Рен ТВ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
-https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=REN-TV_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDYxOTMyMCIsImV4cCI6MTc5ODIwNTg3MywiaHdpZCI6Ijc4MWI4YzQ1ODVlMmI0ZDJmYWFkYzczYmVmY2RiN2JkY2U5ZjUxNmFiNmU2Nzg5MWY2NjY5OTA2MzBlODkzYjgiLCJsYXN0X3JlcV9kYXRlIjoxNzk3NjAxMDczLCJzZXNzaW9uX2lkIjoiOTY5Nzg3M2E0OTBkYjE4NzY0YzMyMGU3YTdkZDcwZGIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.-KrtZtwyMdTp8vkDQVbeh9klOA89Zl_Yzs3emClM6Fs
+https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=REN-TV_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDYxOTMyMCIsImV4cCI6MTc5ODIwNjE5NiwiaHdpZCI6Ijc4MWI4YzQ1ODVlMmI0ZDJmYWFkYzczYmVmY2RiN2JkY2U5ZjUxNmFiNmU2Nzg5MWY2NjY5OTA2MzBlODkzYjgiLCJsYXN0X3JlcV9kYXRlIjoxNzk3NjAxMzk2LCJzZXNzaW9uX2lkIjoiYjcwNTcwZmJjNmY0MTU0ZWI2MDQ0OTI3NWQwNmU0MDAiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.Acni1WVVn_TfgB3-hf8NbDI3dsO7GplDXhGrX1nQoOk
 
 #EXTINF:-1 tvg-id="spas"tvg-logo="https://epg.iptvx.one/picons/spas.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Спас
 https://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
