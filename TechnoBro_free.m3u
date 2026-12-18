@@ -14,8 +14,9 @@ https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=Cm
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=ni9QQuZPK0yQpEhVSfRIfQ&e=2095344094&scheme=https
 
-#EXTINF:-1 tvg-id="5kanal-ru"tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Пятый Канал HDhttps://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=5_kanal.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDYxOTMyMCIsImV4cCI6MTc5ODA0MTY5MiwiaHdpZCI6IjViMjk1NDZjODE3YmZmOGEwMjE5YWMzOThiZTc3YTg1NWQ4MWRmOTg1OGIzNzk5NmM1ZTgwNjQwMTNmNTUzOGMiLCJsYXN0X3JlcV9kYXRlIjoxNzk3NDM2ODkyLCJzZXNzaW9uX2lkIjoiNGM1MjllNGEwZGNkOTEwNDg5OThiYjE3MDQyNjM2NWMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.qgP9Hy79YjTPcpYo5HSgD5rr5jEDMdEyJyo8moyGIdU
-https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=5_kanal.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDYxOTMyMCIsImV4cCI6MTc5ODA0MTY5MiwiaHdpZCI6IjViMjk1NDZjODE3YmZmOGEwMjE5YWMzOThiZTc3YTg1NWQ4MWRmOTg1OGIzNzk5NmM1ZTgwNjQwMTNmNTUzOGMiLCJsYXN0X3JlcV9kYXRlIjoxNzk3NDM2ODkyLCJzZXNzaW9uX2lkIjoiNGM1MjllNGEwZGNkOTEwNDg5OThiYjE3MDQyNjM2NWMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.qgP9Hy79YjTPcpYo5HSgD5rr5jEDMdEyJyo8moyGIdU
+#EXTINF:-1 tvg-id="5kanal-ru"tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Пятый Канал HD
+  https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=5_kanal.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDYxOTMyMCIsImV4cCI6MTc5ODA0MTY5MiwiaHdpZCI6IjViMjk1NDZjODE3YmZmOGEwMjE5YWMzOThiZTc3YTg1NWQ4MWRmOTg1OGIzNzk5NmM1ZTgwNjQwMTNmNTUzOGMiLCJsYXN0X3JlcV9kYXRlIjoxNzk3NDM2ODkyLCJzZXNzaW9uX2lkIjoiNGM1MjllNGEwZGNkOTEwNDg5OThiYjE3MDQyNjM2NWMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.qgP9Hy79YjTPcpYo5HSgD5rr5jEDMdEyJyo8moyGIdU
+
 
 #EXTINF:-1 tvg-id="kultura"tvg-logo="https://epg.iptvx.one/picons/kultura.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Россия К HD
 https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
@@ -139,7 +140,7 @@ https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-classic-hd/playlist.fmp4
 EXTINF:-1 tvg-id="bridge-tv-dance"tvg-logo="https://epg.iptvx.one/picons/bridge-tv-dance.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV Hits
 https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridgemedia-hits-hd/playlist.fmp4.m3u8?partnerID=OpenLink
 
-EXTINF:-1 tvg-id="bridge-tv-shlager"tvg-logo="https://epg.iptvx.one/picons/bridge-tv-shlager.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV Шлягер
+#EXTINF:-1 tvg-id="bridge-tv-shlager"tvg-logo="https://epg.iptvx.one/picons/bridge-tv-shlager.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV Шлягер
 https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-shlyager/playlist.fmp4.m3u8?partnerID=OpenLink
 
 EXTINF:-1 tvg-id="bridge-tv-shlagerbridge-hd"tvg-logo="https://epg.iptvx.one/picons/bridge-hd.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV Deluxe
@@ -162,6 +163,10 @@ https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=c4
 #EXTINF:-1 tvg-id="ntv-serial"tvg-logo="https://epg.iptvx.one/picons/ntv-serial.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla 5.0",НТВ Сериал
 #EXTVLCOPT:http-user-agent=Mozilla 5.0
 https://cdn.ntv.ru/th_serial/index.m3u8
+
+#EXTINF:-1 tvg-id="ntv-xit"tvg-logo="https://abc.doas.top/picons/ntv-xit.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla 5.0",НТВ-Хит
+#EXTVLCOPT:http-user-agent=Mozilla 5.0
+https://cdn.ntv.ru/th_hit/index.m3u8
 
 #EXTINF:-1 tvg-id="neizvestnaya-rosia"tvg-logo="https://epg.iptvx.one/picons/neizvestnaya-rosia.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla 5.0",НТВ Неизвестная Россия
 #EXTVLCOPT:http-user-agent=Mozilla 5.0
