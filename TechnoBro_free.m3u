@@ -24,9 +24,6 @@ https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 #EXTINF:-1 tvg-id="rossia-24"tvg-logo="https://epg.iptvx.one/picons/rossia-24.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Россия 24 HD
 https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 
-#EXTINF:-1 tvg-id="karusel"tvg-logo="https://epg.iptvx.one/picons/karusel.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Карусель HD
-http://foenian.otttv.pw/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/20012/index.m3u8
-
 #EXTINF:-1 tvg-id="otr"tvg-logo="https://epg.iptvx.one/picons/otr.png"group-title="Общероссийские 🇷🇺":http-user-agent="	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36",ОТР HD
 #EXTVLCOPT:http-user-agent=	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=QNnstf9E4icohGo_Y7WFzw&e=2096539902&scheme=https
@@ -118,7 +115,7 @@ https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
 #EXTINF:-1 tvg-id="tnt4"tvg-logo="https://epg.iptvx.one/picons/tnt4.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36",ТНТ4 HD
 https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=JIJKbvLfTu35UB5aKdiy5Q&e=2095329178&scheme=https
 
-#EXTINF:-1 tvg-id="belarus1"tvg-logo="https://epg.iptvx.one/picons/belarus1hd.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla 5.0",Беларусь 1 HD
+#EXTINF:-1 tvg-id="belarus1"tvg-logo="https://epg.iptvx.one/picons/belarus1hd.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36",Беларусь 1 HD
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="belarus2"tvg-logo="https://epgx.net/picons/belarus2hd.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla 5.0",Беларусь 2 HD
@@ -139,7 +136,7 @@ https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-classic-hd/playlist.fmp4
 EXTINF:-1 tvg-id="bridge-tv-dance"tvg-logo="https://epg.iptvx.one/picons/bridge-tv-dance.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV Hits
 https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridgemedia-hits-hd/playlist.fmp4.m3u8?partnerID=OpenLink
 
-#EXTINF:-1 tvg-id="bridge-tv-shlager"tvg-logo="https://epg.iptvx.one/picons/bridge-tv-shlager.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV Шлягер
+EXTINF:-1 tvg-id="bridge-tv-shlager"tvg-logo="https://epg.iptvx.one/picons/bridge-tv-shlager.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV Шлягер
 https://hls2-bridgemedia.cdnvideo.ru/bridgemedia/bridge-shlyager/playlist.fmp4.m3u8?partnerID=OpenLink
 
 EXTINF:-1 tvg-id="bridge-tv-shlagerbridge-hd"tvg-logo="https://epg.iptvx.one/picons/bridge-hd.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV Deluxe
