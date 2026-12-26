@@ -112,7 +112,7 @@ https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-prazdnik"tvg-logo="https://epg.iptvx.one/picons/smotrim-100-prazdnik.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Смотрим 100% Праздник
 https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
 
-#EXTINF:-1 tvg-id="tnt4"tvg-logo="https://epg.iptvx.one/picons/tnt4.png"group-title="Общероссийские 🇷🇺":http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36",ТНТ4 HD
+#EXTINF:-1 tvg-id="tnt4"tvg-logo="https://epg.iptvx.one/picons/tnt4.png"group-title="Общероссийские 🇷🇺":http-user-agent="",ТНТ4 HD
 https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=r5Lt2GimWrmTnJhGezF7Xg&e=2098296512&scheme=https
 
 EXTINF:-1 tvg-id="bridge-tv"tvg-logo="https://epg.iptvx.one/picons/bridge-tv.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Bridge TV
