@@ -33,7 +33,7 @@ https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=QN
 http://31.131.141.195:8000/play/1100/index.m3u8
 
 #EXTINF:-1 tvg-id="rentv"tvg-logo="https://epg.iptvx.one/picons/rentv.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Рен ТВ HD
-https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=REN-TV_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDYxOTMyMCIsImV4cCI6MTc5ODI2NTI3NCwiaHdpZCI6Ijk1NjgzZmI0ODU3ZGJiNzhlNWVkYzdkYjk2ZTk1N2ZiYjk2YTcyM2M0NDgxZjc2OGIyNDhhZmUwNDQxODFlYzQiLCJsYXN0X3JlcV9kYXRlIjoxNzk3NjYwNDc0LCJzZXNzaW9uX2lkIjoiZTg1ZWI3OTQ0ZDE3ZjU3MjEzNjFjMzk1YjVkNzVjODEiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.39bWZtm_8mGY3_cWkuihZFhk2ENj998CehFi33YI6cc
+https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=REN-TV_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNDIxOTAxMDYxOTMyMCIsImV4cCI6MTc5ODkwMDQwNywiaHdpZCI6IjJmYjU5YzUxMTcwNGRiZGEwMzdkZDJkODk5NzViNTAxNzJlMGU5ZGI5ZWVkMzBkOGY3N2NjZWJiMjM4YjhiNWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjk1NjA3LCJzZXNzaW9uX2lkIjoiNWI1OGRkZjgzZTZiODU5MTRjNTdhZDAwOTFmYmNiNTMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.BJojxusSyzqk0Tz8_XrpBvpRyzqyAgXNJWUrXvs5QQE
 
 #EXTINF:-1 tvg-id="spas"tvg-logo="https://epg.iptvx.one/picons/spas.png"group-title="Общероссийские 🇷🇺":http-user-agent="",Спас
 https://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
